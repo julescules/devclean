@@ -9,7 +9,7 @@ description = "Find and remove node_modules, .venv, target, __pycache__ and othe
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 authors = [{ name = "julescules" }]
 keywords = ["cli", "disk-space", "cleanup", "node_modules", "venv", "developer-tools"]
 classifiers = [
@@ -41,4 +41,4 @@ addopts = "-q"
 
 [tool.ruff]
 line-length = 110
-target-version = "py39"
+target-version = "py311"
